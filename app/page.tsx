@@ -30,14 +30,14 @@ const goldCode = `def find_pair(
     return None`
 
 const facts = [
-  ['4 years', 'Building software', 'Backend · front end · data'],
-  ['500+', 'Problems solved', 'LeetCode / Codeforces'],
-  ['7th place', 'EtCPC City Cup', 'Competitive programming, 2024'],
+  ['27', 'AI projects delivered', 'Freelance on Upwork'],
+  ['100%', 'Job Success', 'Upwork rating'],
+  ['500+', 'Problems solved', 'LeetCode / Codeforces · A2SV'],
 ]
 
 const nowBuilding: { status: string; title: string; body: string; tags: string[] }[] = [
+  { status: 'Recent build', title: 'Upwork market scanner & proposal drafter', body: 'An automation system that connects to Upwork\'s official MCP server, scans the market every week, analyzes competitors, and drafts proposals for matching jobs, so the manual search and first draft are done before I open the laptop.', tags: ['n8n', 'Node.js', 'Claude API', 'MCP', 'Docker'] },
   { status: 'Built · private repo', title: 'LeadHunter: B2B lead extraction engine', body: 'Type "tour operators in Addis Ababa" and it collects matching businesses, audits each website for booking, payments, CRM, and chat signals, scores their digital maturity, and recommends which system to pitch. Leads stream to a dashboard in real time and export to CSV.', tags: ['Next.js', 'NestJS', 'Redis queues', 'Python + Playwright', 'PostgreSQL'] },
-  { status: 'Early stage', title: 'AI SaaS for e-commerce brands & creative teams', body: 'Next up: a product that helps online brands and creative teams earn more and save time. I am talking to brands first to pick one painful workflow, then building it with LLM features backed by evaluations.', tags: ['TypeScript', 'LLM APIs', 'Evals', 'E-commerce APIs'] },
 ]
 
 const projects: { title: string; body: string; tags: string[]; url?: string }[] = [
@@ -48,19 +48,27 @@ const projects: { title: string; body: string; tags: string[]; url?: string }[] 
 ]
 
 const experience: { period: string; company: string; role: string; body: string }[] = [
+  { period: 'Freelance', company: 'Upwork', role: 'Full-Stack AI Developer', body: '27 AI projects delivered with 100% Job Success: full-stack apps, AI features, n8n automation, and AI content pipelines for startups and growing businesses.' },
   { period: 'Nov 2024 → now', company: 'Intertechub', role: 'Backend Developer', body: 'Designing and building APIs with Node.js, Express, and MongoDB, and optimizing database performance.' },
   { period: 'Freelance', company: 'AfterQuery & Revelo', role: 'AI Code Evaluator', body: 'Debugging and evaluating AI-generated Python, JavaScript, and C++ for model training, and writing gold-standard solutions and rationales.' },
   { period: 'Jul → Sep 2024', company: 'EagleLion Systems', role: 'Front-end Developer', body: 'Built a digital health care management system in Next.js and wrote its technical documentation.' },
   { period: 'Apr 2024 → 2025', company: 'Africa to Silicon Valley', role: 'A2SV Fellow', body: '500+ algorithm problems solved and peer mentoring in DP, graphs, and trees. 7th place in the EtCPC City Cup (May 2024).' },
-  { period: '2022 → now', company: 'Adama Science and Technology University', role: 'BSc Software Engineering', body: 'Coursework in full-stack web development, algorithms and data structures, and object-oriented programming.' },
+  { period: '2022 → now', company: 'Adama Science and Technology University', role: 'BSc Software Engineering', body: 'Coursework in full-stack web development, algorithms and data structures, and object-oriented programming. Currently completing IBM\'s Full Stack course.' },
 ]
 
-const skills = {
-  Engineering: ['Python', 'TypeScript', 'JavaScript', 'Node.js', 'Express', 'NestJS', 'Next.js', 'FastAPI', 'SQL'],
-  'Data & infrastructure': ['PostgreSQL', 'MongoDB', 'Redis', 'Docker', 'Playwright', 'Pandas', 'NumPy'],
-  'AI & LLMs': ['LLM code evaluation', 'Prompt engineering', 'RLHF / SFT data'],
-  'Learning now': ['GTM engineering', 'LLM agents', 'CRM integrations'],
-}
+const services: { title: string; body: string; tags: string[] }[] = [
+  { title: 'Full-stack apps & MVPs', body: 'Web apps and MVPs from database to UI, built to ship and to grow.', tags: ['Next.js', 'React', 'Node.js', 'TypeScript', 'PostgreSQL', 'MongoDB', 'FastAPI'] },
+  { title: 'AI features in your product', body: 'Chatbots, content generation, and document processing inside your app.', tags: ['OpenAI API', 'Claude API', 'Prompt engineering', 'LLM evals'] },
+  { title: 'AI agents & automation', body: 'Workflows that remove manual work: API integrations and scheduled reports.', tags: ['n8n', 'MCP', 'API integrations', 'Redis queues', 'Docker'] },
+  { title: 'AI content pipelines', body: 'Image and video generation at scale, from prompt to finished asset.', tags: ['Image generation', 'Video generation', 'Batch pipelines'] },
+]
+
+const workSteps = [
+  ['Understand', 'A short call or message to understand the goal'],
+  ['Plan', 'A clear plan with milestones before I write code'],
+  ['Update', 'Regular updates and demos, so there are no surprises'],
+  ['Deliver', 'Clean, documented code you own, plus support after launch'],
+]
 
 const navItems = [
   ['overview', '01 Intro'],
@@ -68,14 +76,14 @@ const navItems = [
   ['work', '03 Work'],
   ['evaluation', '04 Evals'],
   ['experience', '05 Experience'],
-  ['skills', '06 Skills'],
+  ['services', '06 Services'],
   ['contact', '07 Contact'],
 ]
 
 const footerGroups: { heading: string; links: [string, string, boolean?][] }[] = [
   { heading: 'Profiles', links: [['GitHub', GITHUB_URL, true], ['LinkedIn', LINKEDIN_URL, true], ['LeetCode', LEETCODE_URL, true], ['Codeforces', CODEFORCES_URL, true]] },
   { heading: 'Contact', links: [['Email', `mailto:${EMAIL}`], ['Resume (PDF)', RESUME_PATH]] },
-  { heading: 'Sections', links: [['About', '#about'], ['Work', '#work'], ['Evals', '#evaluation'], ['Experience', '#experience'], ['Skills', '#skills']] },
+  { heading: 'Sections', links: [['About', '#about'], ['Work', '#work'], ['Evals', '#evaluation'], ['Experience', '#experience'], ['Services', '#services']] },
 ]
 
 const container = 'mx-auto w-full max-w-[1280px] px-4 tab:px-6'
@@ -137,11 +145,11 @@ export default function Page() {
         <section id="overview" aria-labelledby="hero-title" className="scroll-mt-20 pb-12 pt-8 tab:pt-12">
           <div className={`${container} grid grid-cols-1 gap-6 tab:grid-cols-12 tab:gap-x-5`}>
             <div className="retro-window max-tab:mr-3 tab:col-span-8">
-              <TitleBar>Nibru Kefyalew Tessema — Software Engineer</TitleBar>
+              <TitleBar>Nibru Kefyalew Tessema — Full-Stack AI Developer</TitleBar>
               <div className="mt-1 bg-highlight px-5 py-7 xs:px-8 wide:px-10 wide:py-10">
-                <p className="font-mono text-xs uppercase tracking-[0.12em]">Nibru Kefyalew Tessema · Software Engineer</p>
-                <h1 id="hero-title" className="mt-4 font-display text-[clamp(40px,10.5vw,62px)] font-extrabold uppercase leading-[0.92] tracking-[-0.035em] wide:text-[94px]">I build automation and AI <span className="text-accent">that helps companies grow.</span></h1>
-                <p className="mt-6 max-w-[58ch] text-[17px] leading-[1.45]">Backend developer and AI code evaluator. I build <strong>APIs and data pipelines</strong>, I know where <strong>LLM output</strong> breaks, and I&apos;m now building the <strong>lead generation and AI tools</strong> that take products to market.</p>
+                <p className="font-mono text-xs uppercase tracking-[0.12em]">Full-Stack AI Developer · Next.js, Node.js · AI Agents &amp; Automation</p>
+                <h1 id="hero-title" className="mt-4 font-display text-[clamp(40px,10.5vw,62px)] font-extrabold uppercase leading-[0.92] tracking-[-0.035em] wide:text-[94px]">I build full-stack apps and AI <span className="text-accent">that remove manual work.</span></h1>
+                <p className="mt-6 max-w-[58ch] text-[17px] leading-[1.45]">For startups and growing businesses: <strong>Next.js and Node.js products</strong>, <strong>AI features inside your app</strong>, and <strong>workflows that remove manual work</strong>, delivered on time and in a form clients can actually use.</p>
                 <div className="mt-7 flex flex-wrap gap-3">
                   <a href="#work" className="retro-key retro-key-primary">See my work <ArrowUpRight className="size-4" aria-hidden="true" /></a>
                   <a href={RESUME_PATH} download className="retro-key"><ArrowDownToLine className="size-4" aria-hidden="true" /> Download resume</a>
@@ -161,7 +169,7 @@ export default function Page() {
 
             <p className="retro-pattern-pink flex items-center gap-3 border-2 border-ink px-4 py-3 font-mono text-sm font-medium uppercase tracking-wide shadow-[5px_5px_0_#000] tab:col-span-11 tab:col-start-2">
               <span className="retro-ticker-arrow" aria-hidden="true">►</span>
-              <span className="bg-emphasis px-1">Open to AI &amp; GTM engineering roles · Jan 2027</span>
+              <span className="bg-emphasis px-1">Available for freelance projects &amp; full-stack AI roles</span>
             </p>
           </div>
         </section>
@@ -172,14 +180,15 @@ export default function Page() {
               <TitleBar>About — README.txt</TitleBar>
               <div className="retro-well mt-1 px-5 py-6 xs:px-8">
                 <p className="font-mono text-xs uppercase tracking-[0.12em]">02 · About</p>
-                <h2 id="about-title" className="mt-2 max-w-[22ch] font-display text-3xl font-extrabold leading-tight tracking-[-0.02em] tab:text-[40px]">Engineer first. Now learning to build for growth.</h2>
-                <p className="mt-4 max-w-[60ch]">I study Software Engineering at Adama Science and Technology University and work as a backend developer at Intertechub. Through A2SV I solved 500+ algorithm problems and mentored peers, and as a freelancer I evaluate AI-generated code for model training. Now I&apos;m learning GTM engineering by building it: LeadHunter finds and qualifies B2B leads, and next is an AI product for e-commerce brands.</p>
+                <h2 id="about-title" className="mt-2 max-w-[22ch] font-display text-3xl font-extrabold leading-tight tracking-[-0.02em] tab:text-[40px]">Engineer first. AI and automation on top.</h2>
+                <p className="mt-4 max-w-[60ch]">I&apos;m a software engineer (BSc in Software Engineering, Adama Science and Technology University) currently completing IBM&apos;s Full Stack course. I work as a backend developer at Intertechub, and on Upwork I&apos;ve delivered 27 AI projects with 100% Job Success, so I know how to turn AI tools into something clients can actually use, on time.</p>
+                <p className="mt-3 max-w-[60ch]">Through A2SV I solved 500+ algorithm problems, and as an AI code evaluator I review LLM-generated code for model training. That&apos;s why the AI features I ship come with tests, not guesses.</p>
               </div>
             </div>
             <div className="retro-window z-10 self-start max-tab:ml-3 tab:col-span-4 tab:col-start-9 tab:row-start-1 tab:mt-28">
               <TitleBar>How I work</TitleBar>
               <ol className="grid gap-1 p-1">
-                {[['Build', 'APIs, data pipelines, LLM features'], ['Measure', 'Evals and metrics, not vibes'], ['Grow', 'Automation that drives revenue']].map(([title, body], index) => <li key={title} className="retro-well flex items-start gap-3 px-3 py-3"><span className="flex size-8 shrink-0 items-center justify-center bg-titlebar font-mono text-sm font-medium text-white">0{index + 1}</span><span><span className="block font-bold">{title}</span><span className="block text-[15px]">{body}</span></span></li>)}
+                {workSteps.map(([title, body], index) => <li key={title} className="retro-well flex items-start gap-3 px-3 py-3"><span className="flex size-8 shrink-0 items-center justify-center bg-titlebar font-mono text-sm font-medium text-white">0{index + 1}</span><span><span className="block font-bold">{title}</span><span className="block text-[15px]">{body}</span></span></li>)}
               </ol>
             </div>
           </div>
@@ -187,11 +196,11 @@ export default function Page() {
 
         <section id="work" aria-labelledby="work-title" className="scroll-mt-20 pt-12">
           <div className={container}>
-            <SectionHeading id="work-title" number="03 · Work" title="What I’m building" intro="Learning GTM engineering by building real tools, then the product they will sell." />
+            <SectionHeading id="work-title" number="03 · Work" title="What I’ve built" intro="Automation and AI systems that do real work, not demos." />
             <div className="grid grid-cols-1 gap-8 tab:grid-cols-12">
               {nowBuilding.map(({ status, title, body, tags }, index) => (
                 <article key={title} className={`retro-window ${index === 0 ? 'max-tab:mr-3 tab:col-span-11 wide:col-span-9' : 'max-tab:ml-3 tab:col-span-10 tab:col-start-3 wide:col-span-8 wide:col-start-5'}`}>
-                  <TitleBar>{index === 0 ? 'Featured project' : 'Next project'}</TitleBar>
+                  <TitleBar>{index === 0 ? 'Recent build' : 'Featured project'}</TitleBar>
                   <div className="mt-1 grid gap-1 wide:grid-cols-[1fr_250px]">
                     <div className="retro-well px-5 py-5">
                       <p className={`inline-block px-2 py-0.5 font-mono text-xs font-medium uppercase tracking-wide ${index === 0 ? 'bg-desktop text-white' : 'bg-accent text-white'}`}>{status}</p>
@@ -295,14 +304,15 @@ export default function Page() {
           </div>
         </section>
 
-        <section id="skills" aria-labelledby="skills-title" className="scroll-mt-20 border-y-2 border-ink bg-highlight py-12">
+        <section id="services" aria-labelledby="services-title" className="scroll-mt-20 border-y-2 border-ink bg-highlight py-12">
           <div className={container}>
-            <SectionHeading id="skills-title" number="06 · Skills" title="What I work with" />
+            <SectionHeading id="services-title" number="06 · Services" title="What I build" intro="Four kinds of work, one engineer from plan to launch." />
             <div className="grid gap-6 xs:grid-cols-2 wide:grid-cols-4">
-              {Object.entries(skills).map(([category, items]) => (
-                <div key={category} className="retro-window">
-                  <TitleBar><h3>{category}</h3></TitleBar>
-                  <ul className="flex flex-wrap gap-1.5 px-2 py-3">{items.map(skill => <li key={skill} className="retro-tag">{skill}</li>)}</ul>
+              {services.map(({ title, body, tags }) => (
+                <div key={title} className="retro-window flex flex-col">
+                  <TitleBar><h3>{title}</h3></TitleBar>
+                  <p className="retro-well mt-1 flex-1 px-3 py-3 text-[15px]">{body}</p>
+                  <ul className="flex flex-wrap gap-1.5 px-2 py-3">{tags.map(tag => <li key={tag} className="retro-tag">{tag}</li>)}</ul>
                 </div>
               ))}
             </div>
@@ -315,8 +325,8 @@ export default function Page() {
               <TitleBar>Contact</TitleBar>
               <div className="px-5 py-6 xs:px-7">
                 <p className="font-mono text-xs uppercase tracking-[0.12em]">07 · Contact</p>
-                <h2 id="contact-title" className="mt-2 font-display text-3xl font-extrabold leading-tight tracking-[-0.02em] tab:text-[40px]">Building AI or GTM systems? Let&apos;s talk.</h2>
-                <p className="mt-3 max-w-[60ch] text-[15px]">I&apos;m looking for AI engineering and GTM engineering roles starting January 2027. Based in Adama, Ethiopia; remote-first and comfortable across timezones.</p>
+                <h2 id="contact-title" className="mt-2 font-display text-3xl font-extrabold leading-tight tracking-[-0.02em] tab:text-[40px]">Tell me what you&apos;re building.</h2>
+                <p className="mt-3 max-w-[60ch] text-[15px]">Send me the goal, and I&apos;ll reply with how I&apos;d approach it. Available for freelance projects and full-stack AI roles. Based in Adama, Ethiopia; remote-first and comfortable across timezones.</p>
                 <div className="mt-6 flex flex-wrap gap-3">
                   <a href={`mailto:${EMAIL}`} className="retro-key retro-key-primary"><Mail className="size-4" aria-hidden="true" /> {EMAIL}</a>
                   <a href={GITHUB_URL} target="_blank" rel="noreferrer" className="retro-key">GitHub</a>

@@ -8,11 +8,11 @@ const mono = IBM_Plex_Mono({ subsets: ['latin'], weight: ['400', '500'], variabl
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://nibruad16.github.io'),
-  title: 'Nibru Kefyalew Tessema — Software Engineer, AI & GTM Systems',
-  description: 'Software engineer building LLM-powered products, the evaluations that keep them honest, and the automation that takes them to market.',
+  title: 'Nibru Kefyalew Tessema — Full-Stack AI Developer',
+  description: 'Full-stack AI developer: Next.js and Node.js apps, AI features inside your product, and AI agents and automation that remove manual work.',
   openGraph: {
-    title: 'Nibru Kefyalew Tessema — Software Engineer',
-    description: 'I build AI systems that help companies grow.',
+    title: 'Nibru Kefyalew Tessema — Full-Stack AI Developer',
+    description: 'I build full-stack apps and AI that remove manual work.',
     url: '/',
     type: 'website',
   },
