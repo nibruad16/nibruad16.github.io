@@ -46,7 +46,15 @@ export default function RootLayout({
   children: React.ReactNode
 }>) {
   return (
-    <html lang="en" className={`${display.variable} ${interfaceFont.variable} ${mono.variable}`}>
+    <html lang="en" className={`${display.variable} ${interfaceFont.variable} ${mono.variable}`} suppressHydrationWarning>
+      <head>
+        {/* Visitors from Upwork (?ref=upwork) don't see contact details, per Upwork's rules. Remembered for the visit. */}
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `try{var s=sessionStorage;if(/[?&]ref=upwork\\b/.test(location.search))s.setItem('ref','upwork');if(s.getItem('ref')==='upwork')document.documentElement.classList.add('from-upwork')}catch(e){}`,
+          }}
+        />
+      </head>
       <body className="antialiased">
         {children}
       </body>

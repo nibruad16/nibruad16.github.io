@@ -242,3 +242,8 @@ a:hover {
     transition-duration: 0.01ms !important;
   }
 }
+
+/* Upwork-safe view (?ref=upwork): hide contact details, show an Upwork note instead. */
+[data-upwork-only] { display: none; }
+.from-upwork [data-private] { display: none !important; }
+.from-upwork [data-upwork-only] { display: block; }

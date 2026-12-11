@@ -152,7 +152,7 @@ export default function Page() {
                 <p className="mt-6 max-w-[58ch] text-[17px] leading-[1.45]">For startups and growing businesses: <strong>Next.js and Node.js products</strong>, <strong>AI features inside your app</strong>, and <strong>workflows that remove manual work</strong>, delivered on time and in a form clients can actually use.</p>
                 <div className="mt-7 flex flex-wrap gap-3">
                   <a href="#work" className="retro-key retro-key-primary">See my work <ArrowUpRight className="size-4" aria-hidden="true" /></a>
-                  <a href={RESUME_PATH} download className="retro-key"><ArrowDownToLine className="size-4" aria-hidden="true" /> Download resume</a>
+                  <a href={RESUME_PATH} download className="retro-key" data-private><ArrowDownToLine className="size-4" aria-hidden="true" /> Download resume</a>
                 </div>
               </div>
             </div>
@@ -326,11 +326,12 @@ export default function Page() {
               <div className="px-5 py-6 xs:px-7">
                 <p className="font-mono text-xs uppercase tracking-[0.12em]">07 · Contact</p>
                 <h2 id="contact-title" className="mt-2 font-display text-3xl font-extrabold leading-tight tracking-[-0.02em] tab:text-[40px]">Tell me what you&apos;re building.</h2>
-                <p className="mt-3 max-w-[60ch] text-[15px]">Send me the goal, and I&apos;ll reply with how I&apos;d approach it. Available for freelance projects and full-stack AI roles. Based in Adama, Ethiopia; remote-first and comfortable across timezones.</p>
+                <p className="mt-3 max-w-[60ch] text-[15px]" data-private>Send me the goal, and I&apos;ll reply with how I&apos;d approach it. Available for freelance projects and full-stack AI roles. Based in Adama, Ethiopia; remote-first and comfortable across timezones.</p>
+                <p className="mt-3 max-w-[60ch] text-[15px]" data-upwork-only>Invite me to your job on Upwork with the goal, and I&apos;ll reply there with how I&apos;d approach it. Based in Adama, Ethiopia; remote-first and comfortable across timezones.</p>
                 <div className="mt-6 flex flex-wrap gap-3">
-                  <a href={`mailto:${EMAIL}`} className="retro-key retro-key-primary"><Mail className="size-4" aria-hidden="true" /> {EMAIL}</a>
+                  <a href={`mailto:${EMAIL}`} className="retro-key retro-key-primary" data-private><Mail className="size-4" aria-hidden="true" /> {EMAIL}</a>
                   <a href={GITHUB_URL} target="_blank" rel="noreferrer" className="retro-key">GitHub</a>
-                  <a href={LINKEDIN_URL} target="_blank" rel="noreferrer" className="retro-key">LinkedIn</a>
+                  <a href={LINKEDIN_URL} target="_blank" rel="noreferrer" className="retro-key" data-private>LinkedIn</a>
                   <a href={LEETCODE_URL} target="_blank" rel="noreferrer" className="retro-key">LeetCode</a>
                   <a href={CODEFORCES_URL} target="_blank" rel="noreferrer" className="retro-key">Codeforces</a>
                 </div>
@@ -343,10 +344,10 @@ export default function Page() {
       <footer className="border-t-2 border-ink bg-window shadow-[inset_0_2px_0_#fff]">
         <div className={`${container} grid grid-cols-2 gap-x-6 gap-y-8 py-10 tab:grid-cols-4`}>
           {footerGroups.map(({ heading, links }) => (
-            <nav key={heading} aria-label={heading}>
+            <nav key={heading} aria-label={heading} {...(heading === 'Contact' ? { 'data-private': '' } : {})}>
               <h2 className="flex items-center gap-2 font-bold"><Folder className="size-5 fill-highlight" aria-hidden="true" /> {heading}</h2>
               <ul className="mt-2 grid pl-7 text-[15px]">
-                {links.map(([label, href, external]) => <li key={label}><a href={href} {...(external ? { target: '_blank', rel: 'noreferrer' } : {})} {...(href === RESUME_PATH ? { download: true } : {})} className="inline-block py-1.5 underline underline-offset-2">{label}</a></li>)}
+                {links.map(([label, href, external]) => <li key={label} {...(label === 'LinkedIn' ? { 'data-private': '' } : {})}><a href={href} {...(external ? { target: '_blank', rel: 'noreferrer' } : {})} {...(href === RESUME_PATH ? { download: true } : {})} className="inline-block py-1.5 underline underline-offset-2">{label}</a></li>)}
               </ul>
             </nav>
           ))}
