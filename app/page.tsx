@@ -49,7 +49,7 @@ const projects: { title: string; body: string; tags: string[]; url?: string }[] 
 
 const experience: { period: string; company: string; role: string; body: string }[] = [
   { period: 'Freelance', company: 'Upwork', role: 'Full-Stack AI Developer', body: '27 AI projects delivered with 100% Job Success: full-stack apps, AI features, n8n automation, and AI content pipelines for startups and growing businesses.' },
-  { period: 'Nov → Dec 2024', company: 'Intertechub', role: 'Backend Developer', body: 'Designed and built APIs with Node.js, Express, and MongoDB, and optimized database performance.' },
+  { period: 'Nov 2024 → Jan 2025', company: 'Intertechub', role: 'Backend Developer', body: 'Designed and built APIs with Node.js, Express, and MongoDB, and optimized database performance.' },
   { period: 'Freelance', company: 'AfterQuery & Revelo', role: 'AI Code Evaluator', body: 'Debugging and evaluating AI-generated Python, JavaScript, and C++ for model training, and writing gold-standard solutions and rationales.' },
   { period: 'Jul → Sep 2024', company: 'EagleLion Systems', role: 'Front-end Developer', body: 'Built a digital health care management system in Next.js and wrote its technical documentation.' },
   { period: 'Apr 2024 → 2025', company: 'Africa to Silicon Valley', role: 'A2SV Fellow', body: '500+ algorithm problems solved and peer mentoring in DP, graphs, and trees. 7th place in the EtCPC City Cup (May 2024).' },
