@@ -2,7 +2,7 @@ import { ArrowDownToLine, ArrowUpRight, ChevronDown, Folder, Mail } from 'lucide
 import { GlobalContactMap } from '@/components/global-contact-map'
 
 const GITHUB_URL = 'https://github.com/nibruad16'
-const LINKEDIN_URL = 'https://linkedin.com/in/nibru-kefyalew-558470310'
+const LINKEDIN_URL = 'https://www.linkedin.com/in/nibru-kefyalew/'
 const LEETCODE_URL = 'https://leetcode.com/u/nibruad21/'
 const CODEFORCES_URL = 'https://codeforces.com/profile/nibruad21'
 const EMAIL = 'nibruad16@gmail.com'
@@ -36,11 +36,13 @@ const facts = [
 ]
 
 const nowBuilding: { status: string; title: string; body: string; tags: string[] }[] = [
-  { status: 'Recent build', title: 'Upwork market scanner & proposal drafter', body: 'An automation system that connects to Upwork\'s official MCP server, scans the market every week, analyzes competitors, and drafts proposals for matching jobs, so the manual search and first draft are done before I open the laptop.', tags: ['n8n', 'Node.js', 'Claude API', 'MCP', 'Docker'] },
+  { status: 'Recent build', title: 'Upwork market scanner & proposal drafter', body: 'An automation system that connects to Upwork\'s official MCP server, scans the market every week, analyzes rates, keywords, and competitors, and drafts proposals for matching jobs. Read-only by design: I review and send everything. The first run analyzed 78 jobs and 85 competitor profiles.', tags: ['n8n', 'Node.js', 'Claude API', 'MCP', 'Docker'] },
   { status: 'Built · private repo', title: 'LeadHunter: B2B lead extraction engine', body: 'Type "tour operators in Addis Ababa" and it collects matching businesses, audits each website for booking, payments, CRM, and chat signals, scores their digital maturity, and recommends which system to pitch. Leads stream to a dashboard in real time and export to CSV.', tags: ['Next.js', 'NestJS', 'Redis queues', 'Python + Playwright', 'PostgreSQL'] },
 ]
 
 const projects: { title: string; body: string; tags: string[]; url?: string }[] = [
+  { title: 'Edbora: salon booking & beauty academy', body: 'MVP for a beauty salon and its academy: public site with booking and academy registration, plus a staff area for reception, intakes, and catalog. Fastify API with Zod and OpenAPI docs on Supabase Postgres.', tags: ['Next.js 15', 'Fastify', 'TypeScript', 'Supabase', 'Turborepo'], url: 'https://github.com/nibruad16/Edbora' },
+  { title: 'SwipeLearn', body: 'AI app that turns blog posts into swipeable knowledge cards: a Flutter mobile app on a FastAPI backend that uses OpenAI to build the cards.', tags: ['Flutter', 'FastAPI', 'OpenAI', 'Docker'], url: 'https://github.com/nibruad16/SWIPELEARN' },
   { title: 'RoastFlow API', body: 'E-commerce backend for a coffee roastery: catalog, cart, checkout, inventory, coupons, and payment gateway integrations.', tags: ['FastAPI', 'SQLAlchemy', 'Pydantic', 'Postgres'] },
   { title: 'Solar radiation data analysis', body: 'Cleaning and analysis pipeline for meteorological data from Benin, Sierra Leone, and Togo: EDA, outlier handling, correlations, and visual reports.', tags: ['Python', 'Pandas', 'NumPy', 'SciPy'], url: 'https://github.com/nibruad16/MoonLight-Energy-Solutions' },
   { title: 'Digital health care management system', body: 'Front end for a health care management system at EagleLion Systems, plus the project documentation.', tags: ['Next.js', 'React', 'Documentation'] },
@@ -48,11 +50,12 @@ const projects: { title: string; body: string; tags: string[]; url?: string }[] 
 ]
 
 const experience: { period: string; company: string; role: string; body: string }[] = [
-  { period: 'Freelance', company: 'Upwork', role: 'Full-Stack AI Developer', body: '27 AI projects delivered with 100% Job Success: full-stack apps, AI features, n8n automation, and AI content pipelines for startups and growing businesses.' },
+  { period: 'Oct 2026 → now', company: 'BAYN Software Solutions and Digital Studio', role: 'Co-founder & Lead Developer', body: 'Lead development of the company\'s software products, including Timhirt Bet, a multi-tenant school management platform with Claude-powered AI features, and present them to schools and organizations.' },
+  { period: 'Jul 2025 → now', company: 'Upwork', role: 'Full-Stack AI Developer', body: '27 AI projects delivered with 100% Job Success: full-stack apps, AI features, n8n automation, and AI content pipelines for startups and growing businesses.' },
+  { period: '2025 → 2026', company: 'AfterQuery & Revelo', role: 'AI Code Evaluator', body: 'Debugging and evaluating AI-generated Python, JavaScript, and C++ for model training, and writing gold-standard solutions and rationales.' },
   { period: 'Nov 2024 → Jan 2025', company: 'Intertechub', role: 'Backend Developer', body: 'Designed and built APIs with Node.js, Express, and MongoDB, and optimized database performance.' },
-  { period: 'Freelance', company: 'AfterQuery & Revelo', role: 'AI Code Evaluator', body: 'Debugging and evaluating AI-generated Python, JavaScript, and C++ for model training, and writing gold-standard solutions and rationales.' },
   { period: 'Jul → Sep 2024', company: 'EagleLion Systems', role: 'Front-end Developer', body: 'Built a digital health care management system in Next.js and wrote its technical documentation.' },
-  { period: 'Apr 2024 → 2025', company: 'Africa to Silicon Valley', role: 'A2SV Fellow', body: '500+ algorithm problems solved and peer mentoring in DP, graphs, and trees. 7th place in the EtCPC City Cup (May 2024).' },
+  { period: 'Apr 2024 → 2025', company: 'Africa to Silicon Valley', role: 'A2SV Fellow', body: '500+ algorithm problems solved and peer mentoring in DP, graphs, and trees. 7th place in the EtCPC City Cup (May 2024), and coordinator and mentor for EtCPC 2024.' },
   { period: '2021 → 2026', company: 'Adama Science and Technology University', role: 'BSc Software Engineering', body: 'Graduated in 2026. Coursework in full-stack web development, algorithms and data structures, and object-oriented programming. Currently completing IBM\'s Full Stack course.' },
 ]
 
