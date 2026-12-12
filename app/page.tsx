@@ -163,7 +163,7 @@ export default function Page() {
                 <dl className="retro-well grid grid-cols-2 gap-x-4 gap-y-5 bg-black! px-4 py-5 text-white tab:grid-cols-1">
                   {facts.map(([value, label, sub]) => <div key={label} className="flex flex-col"><dt className="order-2 mt-1 text-sm">{label}</dt><dd className="order-1 font-display text-3xl font-extrabold text-highlight">{value}</dd><dd className="order-3 font-mono text-xs text-[#c8c8c8]">{sub}</dd></div>)}
                 </dl>
-                <p className="mt-2 flex items-center justify-between px-1 font-mono text-xs"><span>Adama, Ethiopia</span><span>remote-ready</span></p>
+                <p className="mt-2 flex items-center justify-between px-1 font-mono text-xs"><span>Addis Ababa, Ethiopia</span><span>remote-ready</span></p>
               </div>
             </div>
 
@@ -294,7 +294,7 @@ export default function Page() {
                   <h3 className="font-display text-2xl font-extrabold leading-tight">One desk. Every timezone.</h3>
                   <p className="mt-2 text-[15px]">Comfortable working async with distributed teams: clear written updates, overlap where it matters, and work that doesn&apos;t wait on meetings.</p>
                   <dl className="mt-4 grid grid-cols-2 gap-2">
-                    <div className="retro-well px-3 py-2"><dt className="font-mono text-xs uppercase">Base</dt><dd className="font-bold">Adama, ET</dd></div>
+                    <div className="retro-well px-3 py-2"><dt className="font-mono text-xs uppercase">Base</dt><dd className="font-bold">Addis Ababa, ET</dd></div>
                     <div className="retro-well px-3 py-2"><dt className="font-mono text-xs uppercase">Coverage</dt><dd className="font-bold">UTC−08 → UTC+09</dd></div>
                   </dl>
                   <p className="mt-4 font-mono text-xs font-medium uppercase tracking-wide">● Open to remote roles</p>
@@ -326,8 +326,8 @@ export default function Page() {
               <div className="px-5 py-6 xs:px-7">
                 <p className="font-mono text-xs uppercase tracking-[0.12em]">07 · Contact</p>
                 <h2 id="contact-title" className="mt-2 font-display text-3xl font-extrabold leading-tight tracking-[-0.02em] tab:text-[40px]">Tell me what you&apos;re building.</h2>
-                <p className="mt-3 max-w-[60ch] text-[15px]" data-private>Send me the goal, and I&apos;ll reply with how I&apos;d approach it. Available for freelance projects and full-stack AI roles. Based in Adama, Ethiopia; remote-first and comfortable across timezones.</p>
-                <p className="mt-3 max-w-[60ch] text-[15px]" data-upwork-only>Invite me to your job on Upwork with the goal, and I&apos;ll reply there with how I&apos;d approach it. Based in Adama, Ethiopia; remote-first and comfortable across timezones.</p>
+                <p className="mt-3 max-w-[60ch] text-[15px]" data-private>Send me the goal, and I&apos;ll reply with how I&apos;d approach it. Available for freelance projects and full-stack AI roles. Based in Addis Ababa, Ethiopia; remote-first and comfortable across timezones.</p>
+                <p className="mt-3 max-w-[60ch] text-[15px]" data-upwork-only>Invite me to your job on Upwork with the goal, and I&apos;ll reply there with how I&apos;d approach it. Based in Addis Ababa, Ethiopia; remote-first and comfortable across timezones.</p>
                 <div className="mt-6 flex flex-wrap gap-3">
                   <a href={`mailto:${EMAIL}`} className="retro-key retro-key-primary" data-private><Mail className="size-4" aria-hidden="true" /> {EMAIL}</a>
                   <a href={GITHUB_URL} target="_blank" rel="noreferrer" className="retro-key">GitHub</a>
