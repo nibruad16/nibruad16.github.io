@@ -49,11 +49,11 @@ const projects: { title: string; body: string; tags: string[]; url?: string }[] 
 
 const experience: { period: string; company: string; role: string; body: string }[] = [
   { period: 'Freelance', company: 'Upwork', role: 'Full-Stack AI Developer', body: '27 AI projects delivered with 100% Job Success: full-stack apps, AI features, n8n automation, and AI content pipelines for startups and growing businesses.' },
-  { period: 'Nov 2024 → now', company: 'Intertechub', role: 'Backend Developer', body: 'Designing and building APIs with Node.js, Express, and MongoDB, and optimizing database performance.' },
+  { period: 'Nov → Dec 2024', company: 'Intertechub', role: 'Backend Developer', body: 'Designed and built APIs with Node.js, Express, and MongoDB, and optimized database performance.' },
   { period: 'Freelance', company: 'AfterQuery & Revelo', role: 'AI Code Evaluator', body: 'Debugging and evaluating AI-generated Python, JavaScript, and C++ for model training, and writing gold-standard solutions and rationales.' },
   { period: 'Jul → Sep 2024', company: 'EagleLion Systems', role: 'Front-end Developer', body: 'Built a digital health care management system in Next.js and wrote its technical documentation.' },
   { period: 'Apr 2024 → 2025', company: 'Africa to Silicon Valley', role: 'A2SV Fellow', body: '500+ algorithm problems solved and peer mentoring in DP, graphs, and trees. 7th place in the EtCPC City Cup (May 2024).' },
-  { period: '2022 → now', company: 'Adama Science and Technology University', role: 'BSc Software Engineering', body: 'Coursework in full-stack web development, algorithms and data structures, and object-oriented programming. Currently completing IBM\'s Full Stack course.' },
+  { period: '2021 → 2026', company: 'Adama Science and Technology University', role: 'BSc Software Engineering', body: 'Graduated in 2026. Coursework in full-stack web development, algorithms and data structures, and object-oriented programming. Currently completing IBM\'s Full Stack course.' },
 ]
 
 const services: { title: string; body: string; tags: string[] }[] = [
@@ -181,7 +181,7 @@ export default function Page() {
               <div className="retro-well mt-1 px-5 py-6 xs:px-8">
                 <p className="font-mono text-xs uppercase tracking-[0.12em]">02 · About</p>
                 <h2 id="about-title" className="mt-2 max-w-[22ch] font-display text-3xl font-extrabold leading-tight tracking-[-0.02em] tab:text-[40px]">Engineer first. AI and automation on top.</h2>
-                <p className="mt-4 max-w-[60ch]">I&apos;m a software engineer (BSc in Software Engineering, Adama Science and Technology University) currently completing IBM&apos;s Full Stack course. I work as a backend developer at Intertechub, and on Upwork I&apos;ve delivered 27 AI projects with 100% Job Success, so I know how to turn AI tools into something clients can actually use, on time.</p>
+                <p className="mt-4 max-w-[60ch]">I&apos;m a software engineer (BSc in Software Engineering, Adama Science and Technology University, 2026) currently completing IBM&apos;s Full Stack course. I&apos;ve worked as a backend developer at Intertechub, and on Upwork I&apos;ve delivered 27 AI projects with 100% Job Success, so I know how to turn AI tools into something clients can actually use, on time.</p>
                 <p className="mt-3 max-w-[60ch]">Through A2SV I solved 500+ algorithm problems, and as an AI code evaluator I review LLM-generated code for model training. That&apos;s why the AI features I ship come with tests, not guesses.</p>
               </div>
             </div>

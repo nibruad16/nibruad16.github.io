@@ -4,17 +4,18 @@
 <meta charset="utf-8">
 <title>Nibru Kefyalew — Full-Stack AI Developer</title>
 <style>
-  @page { size: A4; margin: 10mm 13mm; }
+  @page { size: A4; margin: 8mm 12mm; }
   * { box-sizing: border-box; margin: 0; padding: 0; }
-  body { font-family: "Segoe UI", Calibri, Arial, sans-serif; font-size: 9.2pt; line-height: 1.26; color: #1a1a1a; }
+  html { zoom: 0.96; }
+  body { font-family: "Segoe UI", Calibri, Arial, sans-serif; font-size: 9.1pt; line-height: 1.24; color: #1a1a1a; }
   a { color: inherit; text-decoration: none; }
   header { text-align: center; margin-bottom: 6px; }
   h1 { font-size: 21pt; letter-spacing: -0.01em; color: #1f3b57; }
   .title { font-size: 11.5pt; color: #2d5a85; margin-top: 1px; }
   .contact { margin-top: 5px; font-size: 8.8pt; color: #333; }
   .contact span + span::before { content: "·"; margin: 0 6px; color: #888; }
-  h2 { font-size: 10pt; text-transform: uppercase; letter-spacing: 0.06em; color: #1f3b57; border-bottom: 1.4px solid #1f3b57; padding-bottom: 1px; margin: 7px 0 4px; }
-  .entry { margin-bottom: 4px; break-inside: avoid; }
+  h2 { font-size: 10pt; text-transform: uppercase; letter-spacing: 0.06em; color: #1f3b57; border-bottom: 1.4px solid #1f3b57; padding-bottom: 1px; margin: 6px 0 3px; }
+  .entry { margin-bottom: 3px; break-inside: avoid; }
   .row { display: flex; justify-content: space-between; gap: 12px; }
   .row b { font-weight: 650; }
   .org { font-style: italic; }
@@ -39,16 +40,9 @@
 </header>
 
 <h2>Summary</h2>
-<p>Full-Stack AI Developer building Next.js and Node.js apps, AI features, and automation that removes manual work for startups and growing businesses. Backend developer at Intertechub, with 27 AI projects delivered on Upwork at 100% Job Success. Software Engineering student currently completing IBM's Full Stack course, with 500+ algorithm problems solved through A2SV and hands-on experience reviewing LLM-generated code for model training.</p>
+<p>Full-Stack AI Developer building Next.js and Node.js apps, AI features, and automation that removes manual work for startups and growing businesses. Delivered 27 AI projects on Upwork at 100% Job Success and built Timhirt Bet, a multi-tenant school management platform with Claude-powered AI features. BSc in Software Engineering (ASTU, 2026), currently completing IBM's Full Stack course, with 500+ algorithm problems solved through A2SV and hands-on experience reviewing LLM-generated code for model training.</p>
 
 <h2>Professional Experience</h2>
-<div class="entry">
-  <div class="row"><div><b>Back-end Developer</b>, <span class="org">Intertechub</span></div><div class="meta">11/2024 – Present · Addis Ababa, Ethiopia</div></div>
-  <ul>
-    <li>Design and build scalable REST APIs with Node.js, Express.js, and MongoDB.</li>
-    <li>Optimize database queries and schemas to improve API performance.</li>
-  </ul>
-</div>
 <div class="entry">
   <div class="row"><div><b>Full-Stack AI Developer (Freelance)</b>, <span class="org">Upwork</span></div><div class="meta">Remote</div></div>
   <ul>
@@ -66,6 +60,12 @@
   </ul>
 </div>
 <div class="entry">
+  <div class="row"><div><b>Back-end Developer</b>, <span class="org">Intertechub</span></div><div class="meta">11/2024 – 12/2024 · Addis Ababa, Ethiopia</div></div>
+  <ul>
+    <li>Designed and built REST APIs with Node.js, Express.js, and MongoDB, and optimized database queries and schemas.</li>
+  </ul>
+</div>
+<div class="entry">
   <div class="row"><div><b>Front-end Developer</b>, <span class="org">EagleLion Systems Technology</span></div><div class="meta">07/2024 – 09/2024 · Addis Ababa, Ethiopia</div></div>
   <ul>
     <li>Developed the front end of a Digital Health Care Management System with Next.js.</li>
@@ -75,11 +75,16 @@
 
 <h2>Projects</h2>
 <div class="entry">
-  <div><b>Upwork Market Scanner &amp; Proposal Drafter</b> · <span class="stack">n8n, Node.js, Claude API, MCP, Docker</span></div>
+  <div class="row"><div><b>Timhirt Bet (ትምህርት ቤት): School Management Platform</b> · <span class="stack">Next.js, NestJS, Prisma, PostgreSQL, Claude API, Turborepo</span></div><div class="meta">10/2026 – Present</div></div>
   <ul>
-    <li>Automation system that connects to Upwork's official MCP server and scans the market every week.</li>
-    <li>Analyzes competitors and uses the Claude API to draft proposals for matching jobs.</li>
+    <li>Multi-tenant platform for Ethiopian schools: admissions, attendance, marks and report cards, fees with SMS reminders, payroll, library, QR ID cards, and multi-branch management.</li>
+    <li>AI features on the Claude API: an English/Amharic study tutor for students and AI-written quizzes for teachers, with per-school usage limits.</li>
+    <li>Built a constraint-based timetable generator and live bus tracking with SMS alerts to parents; load-tested with 30 schools and 65,000 students at 0 errors.</li>
   </ul>
+</div>
+<div class="entry">
+  <div><b>Upwork Market Scanner &amp; Proposal Drafter</b> · <span class="stack">n8n, Node.js, Claude API, MCP, Docker</span></div>
+  <ul><li>Connects to Upwork's official MCP server, scans the market every week, analyzes competitors, and drafts proposals for matching jobs with the Claude API.</li></ul>
 </div>
 <div class="entry">
   <div><b>LeadHunter: B2B Lead Extraction Engine</b> · <span class="stack">Next.js, NestJS, Redis queues, Python + Playwright, PostgreSQL</span></div>
@@ -99,7 +104,7 @@
 
 <h2>Skills</h2>
 <div class="skills">
-  <div><b>Full-Stack:</b> Next.js, React, Node.js, Express.js, NestJS, TypeScript, JavaScript, Python, FastAPI</div>
+  <div><b>Full-Stack:</b> Next.js, React, Node.js, Express.js, NestJS, TypeScript, JavaScript, Python, FastAPI, Prisma</div>
   <div><b>AI &amp; LLMs:</b> OpenAI API, Claude API, AI agents, prompt engineering, LLM code evaluation, RLHF / SFT data</div>
   <div><b>Automation &amp; DevOps:</b> n8n, MCP, API integrations, Docker, Redis queues, Playwright</div>
   <div><b>Data:</b> PostgreSQL, MongoDB, SQL, Pandas, NumPy</div>
@@ -107,15 +112,12 @@
 
 <h2>Education</h2>
 <div class="entry">
-  <div class="row"><div><b>BSc Software Engineering</b>, <span class="org">Adama Science and Technology University</span></div><div class="meta">05/2022 – Present · Adama, Ethiopia</div></div>
+  <div class="row"><div><b>BSc Software Engineering</b>, <span class="org">Adama Science and Technology University</span></div><div class="meta">2021 – 2026 · Adama, Ethiopia</div></div>
   <ul><li>Coursework: Full-Stack Web Development, Algorithms and Data Structures, Object-Oriented Programming, and Java.</li></ul>
 </div>
 <div class="entry">
   <div class="row"><div><b>Software Engineering Fellow</b>, <span class="org">A2SV (Africa to Silicon Valley)</span></div><div class="meta">04/2024 – 2025 · Adama, Ethiopia</div></div>
-  <ul>
-    <li>Solved 500+ algorithm problems on LeetCode and Codeforces, optimizing for time and space complexity.</li>
-    <li>Mentored peers on dynamic programming, graphs, and trees.</li>
-  </ul>
+  <ul><li>Solved 500+ algorithm problems on LeetCode and Codeforces and mentored peers on dynamic programming, graphs, and trees.</li></ul>
 </div>
 <div class="entry">
   <div class="row"><div><b>Full Stack Course (in progress)</b>, <span class="org">IBM</span></div><div class="meta">Online</div></div>
@@ -126,8 +128,7 @@
   <div class="row"><div><b>7th Place, EtCPC City Cup Contest</b>, <span class="org">Ethiopian Collegiate Programming Contest</span></div><div class="meta">05/2024</div></div>
 </div>
 <div class="entry">
-  <div class="row"><div><b>Social Media Team Member</b>, <span class="org">Computer Science and Engineering Club (CSEC)</span></div><div class="meta">10/2024 – Present · Adama, Ethiopia</div></div>
-  <ul><li>Produce video content and manage visual media to grow the club's social media engagement.</li></ul>
+  <div class="row"><div><b>Social Media Team Member</b>, <span class="org">Computer Science and Engineering Club (CSEC)</span> · video content and visual media</div><div class="meta">10/2024 – Present · Adama, Ethiopia</div></div>
 </div>
 </body>
 </html>
