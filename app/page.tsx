@@ -35,9 +35,9 @@ const facts = [
   ['500+', 'Problems solved', 'LeetCode / Codeforces · A2SV'],
 ]
 
-const nowBuilding: { status: string; title: string; body: string; tags: string[] }[] = [
+const nowBuilding: { status: string; title: string; body: string; tags: string[]; url?: string }[] = [
   { status: 'Recent build', title: 'Upwork market scanner & proposal drafter', body: 'An automation system that connects to Upwork\'s official MCP server, scans the market every week, analyzes rates, keywords, and competitors, and drafts proposals for matching jobs. Read-only by design: I review and send everything. The first run analyzed 78 jobs and 85 competitor profiles.', tags: ['n8n', 'Node.js', 'Claude API', 'MCP', 'Docker'] },
-  { status: 'Built · private repo', title: 'LeadHunter: B2B lead extraction engine', body: 'Type "tour operators in Addis Ababa" and it collects matching businesses, audits each website for booking, payments, CRM, and chat signals, scores their digital maturity, and recommends which system to pitch. Leads stream to a dashboard in real time and export to CSV.', tags: ['Next.js', 'NestJS', 'Redis queues', 'Python + Playwright', 'PostgreSQL'] },
+  { status: 'Built · open source', url: 'https://github.com/nibruad16/distributed-lead-extraction-engine', title: 'LeadHunter: B2B lead extraction engine', body: 'Type "tour operators in Addis Ababa" and it collects matching businesses, audits each website for booking, payments, CRM, and chat signals, scores their digital maturity, and recommends which system to pitch. Leads stream to a dashboard in real time and export to CSV.', tags: ['Next.js', 'NestJS', 'Redis queues', 'Python + Playwright', 'PostgreSQL'] },
 ]
 
 const projects: { title: string; body: string; tags: string[]; url?: string }[] = [
@@ -201,7 +201,7 @@ export default function Page() {
           <div className={container}>
             <SectionHeading id="work-title" number="03 · Work" title="What I’ve built" intro="Automation and AI systems that do real work, not demos." />
             <div className="grid grid-cols-1 gap-8 tab:grid-cols-12">
-              {nowBuilding.map(({ status, title, body, tags }, index) => (
+              {nowBuilding.map(({ status, title, body, tags, url }, index) => (
                 <article key={title} className={`retro-window ${index === 0 ? 'max-tab:mr-3 tab:col-span-11 wide:col-span-9' : 'max-tab:ml-3 tab:col-span-10 tab:col-start-3 wide:col-span-8 wide:col-start-5'}`}>
                   <TitleBar>{index === 0 ? 'Recent build' : 'Featured project'}</TitleBar>
                   <div className="mt-1 grid gap-1 wide:grid-cols-[1fr_250px]">
@@ -213,6 +213,7 @@ export default function Page() {
                     <div className="px-3 py-3">
                       <h4 className="font-mono text-xs font-medium uppercase tracking-wide">Stack</h4>
                       <ul className="mt-2 flex flex-wrap gap-1.5">{tags.map(tag => <li key={tag} className="retro-tag">{tag}</li>)}</ul>
+                      {url && <a href={url} target="_blank" rel="noreferrer" className="retro-key mt-4 min-h-9! w-full">View repo<span className="sr-only">: {title} (opens in a new tab)</span> <ArrowUpRight className="size-4" aria-hidden="true" /></a>}
                     </div>
                   </div>
                 </article>
