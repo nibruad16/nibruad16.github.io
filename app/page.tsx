@@ -36,7 +36,7 @@ const facts = [
 ]
 
 const nowBuilding: { status: string; title: string; body: string; tags: string[]; url?: string }[] = [
-  { status: 'Recent build', title: 'Upwork market scanner & proposal drafter', body: 'An automation system that connects to Upwork\'s official MCP server, scans the market every week, analyzes rates, keywords, and competitors, and drafts proposals for matching jobs. Read-only by design: I review and send everything. The first run analyzed 78 jobs and 85 competitor profiles.', tags: ['n8n', 'Node.js', 'Claude API', 'MCP', 'Docker'] },
+  { status: 'Recent build · open source', url: 'https://github.com/nibruad16/upwork-market-scanner', title: 'Upwork market scanner & proposal drafter', body: 'An automation system that connects to Upwork\'s official MCP server, scans the market every week, analyzes rates, keywords, and competitors, and drafts proposals for matching jobs. Read-only by design: I review and send everything. The first run analyzed 78 jobs and 85 competitor profiles.', tags: ['n8n', 'Node.js', 'Claude API', 'MCP', 'Docker'] },
   { status: 'Built · open source', url: 'https://github.com/nibruad16/distributed-lead-extraction-engine', title: 'LeadHunter: B2B lead extraction engine', body: 'Type "tour operators in Addis Ababa" and it collects matching businesses, audits each website for booking, payments, CRM, and chat signals, scores their digital maturity, and recommends which system to pitch. Leads stream to a dashboard in real time and export to CSV.', tags: ['Next.js', 'NestJS', 'Redis queues', 'Python + Playwright', 'PostgreSQL'] },
 ]
 
